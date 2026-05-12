@@ -1,0 +1,15 @@
+{
+  "project": "convenience-store",
+  "primary_live_graph": "axon",
+  "secondary_graph": "codegraphcontext",
+  "snapshot_tool": "graphify",
+  "memory_backend": "graphiti",
+  "last_snapshot_at": "",
+  "last_memory_sync_at": "",
+  "focus_area": "MVP narrative branch content",
+  "notes": [
+    "2026-05-09: Added midnight, dawn_hell, and dawn_choice event files and registered all stage events in src/data/index.ts.",
+    "2026-05-09: Static event audit: 15 events, 47 choices, 21 next targets, no missing non-ending targets.",
+    "2026-05-09: npm run build passes; runtime asset/audio coverage still needs browser verification."
+  ]
+}

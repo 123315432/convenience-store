@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">规则怪谈：便利店</string>
+    <string name="title_activity_main">Rules Horror: Convenience Store</string>
+    <string name="package_name">com.ruleshorror.conveniencestore</string>
+    <string name="custom_url_scheme">com.ruleshorror.conveniencestore</string>
+</resources>

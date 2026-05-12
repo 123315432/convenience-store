@@ -1,0 +1,13 @@
+{
+  "appid": "touristappid",
+  "projectname": "convenience-store-wechat-poc",
+  "compileType": "game",
+  "miniprogramRoot": "./",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": "1.0.1",
+  "name": "convenience-store",
+  "path": "D:\\Code\\convenience-store",
+  "stats": {
+    "files": 24,
+    "symbols": 68,
+    "relationships": 221,
+    "clusters": 6,
+    "flows": 0,
+    "dead_code": 0,
+    "coupled_pairs": 0,
+    "embeddings": 92
+  },
+  "last_indexed_at": "2026-05-08T23:44:49.547967+00:00"
+}

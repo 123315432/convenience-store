@@ -1,0 +1,32 @@
+{
+  "name": "rules-horror-convenience-store",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "cap:sync": "cap sync android",
+    "android:debug": "cd android && gradlew.bat assembleDebug",
+    "mini:build": "python scripts/build_minigame_poc.py",
+    "mini:check": "python scripts/check_wechat_minigame_poc.py",
+    "mini:smoke": "node scripts/smoke_minigame_poc.cjs"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.2",
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.3.1",
+    "@capacitor/cli": "^8.3.1",
+    "@capacitor/core": "^8.3.1",
+    "@types/howler": "^2.2.12",
+    "howler": "^2.2.4"
+  },
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,28 @@
+- main [ref=e29]:
+  - generic [ref=e30]:
+    - generic [ref=e31]:
+      - generic [ref=e32]: 时间
+      - strong [ref=e33]: 22:00
+    - generic "理智值 82" [ref=e34]:
+      - generic [ref=e35]: 理智
+      - strong [ref=e38]: "82"
+  - generic [ref=e39]:
+    - generic [ref=e41]: CAM 03 / POS
+    - article [ref=e42]:
+      - paragraph [ref=e43]: 22:00 / 黄昏过渡 22:00
+      - heading "交接班" [level=1] [ref=e44]
+      - generic [ref=e45]: 白班的李姐收拾东西准备走。她把工牌摘下来，动作比正常交接慢了半拍。 她犹豫了一下，从口袋里掏出一张折叠的纸条递给你：“这个……你看看就好。别让经理知道。” 收银台下面压着崭新的《员工手册》，封面干净得像从来没有被人翻过。
+  - region "选项" [ref=e46]:
+    - button "A) 接过纸条，仔细阅读" [ref=e47] [cursor=pointer]:
+      - generic [ref=e48]: A)
+      - text: 接过纸条，仔细阅读
+    - button "B) “不用了，我按公司手册来就行”" [ref=e49] [cursor=pointer]:
+      - generic [ref=e50]: B)
+      - text: “不用了，我按公司手册来就行”
+    - button "C) “这是什么意思？能说清楚点吗？”" [ref=e51] [cursor=pointer]:
+      - generic [ref=e52]: C)
+      - text: “这是什么意思？能说清楚点吗？”
+  - navigation "快捷入口" [ref=e53]:
+    - button "📋 规则手册" [ref=e54] [cursor=pointer]
+    - button "📝 已知信息" [ref=e55] [cursor=pointer]
+    - button "↻ 重开" [ref=e56] [cursor=pointer]

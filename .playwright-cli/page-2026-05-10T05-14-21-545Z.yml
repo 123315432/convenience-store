@@ -1,0 +1,30 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - heading "规则怪谈" [level=1] [ref=e5]
+    - paragraph [ref=e6]: 遵守规则，但是哪一套？
+  - region "选择场景" [ref=e7]:
+    - article [ref=e8]:
+      - generic [ref=e9]: 🏪
+      - generic [ref=e10]:
+        - heading "第一夜·夜明珠便利店" [level=2] [ref=e11]
+        - paragraph [ref=e12]: 22:00 — 06:00
+      - button "新游戏" [ref=e14] [cursor=pointer]
+    - article [ref=e15]:
+      - generic [ref=e16]: 🏥
+      - generic [ref=e17]:
+        - heading "第二夜·仁爱医院急诊" [level=2] [ref=e18]
+        - paragraph [ref=e19]: 23:00 — 07:00
+      - button "新游戏" [ref=e21] [cursor=pointer]
+    - article [ref=e22]:
+      - generic [ref=e23]: 🕯️
+      - generic [ref=e24]:
+        - heading "第三夜·长安殡仪馆" [level=2] [ref=e25]
+        - paragraph [ref=e26]: 22:00 — 06:00
+      - button "新游戏" [ref=e28] [cursor=pointer]
+    - article:
+      - generic: 🗄️
+      - generic:
+        - heading "最终章·公司档案室" [level=2]
+        - paragraph: 黎明之后
+      - generic:
+        - button "完成任意一夜后解锁" [disabled]
